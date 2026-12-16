@@ -1,0 +1,43 @@
+[
+    {
+        "title": "HTML",
+        "image": "html.svg",
+        "description": "Linguagem de marcação que define a estrutura das páginas web.",
+        "rating": 4
+
+        
+    },
+
+    {
+        "title": "CSS",
+        "image": "css.svg",
+        "description": "Linguagem de estilos usada para o aspeto e o layout das páginas.",
+        "rating": 5
+
+        
+    },
+
+    {
+        "title": "JavaScript",
+        "image": "js.svg",
+        "description": "Linguagem que dá interatividade às páginas no browser.",
+        "rating": 3
+
+        
+    },
+
+    {
+        "title": "React",
+        "image": "react.svg",
+        "description": "Biblioteca para construir interfaces com componentes reutilizáveis.",
+        "rating": 4
+
+        
+    }
+
+
+
+
+
+
+]
